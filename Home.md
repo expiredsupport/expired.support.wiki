@@ -1,8 +1,9 @@
-Welcome to the expired.support wiki! This is just my public notepad for ideas.
+# Welcome to the expired.support wiki! 
+This is just my public notepad for ideas.
 
 
 ***
-# Community/Neighborhood Wifi
+## Community/Neighborhood Wifi
 * PrivateLTE
   * Compatible Apple Devices - https://support.apple.com/guide/deployment/support-for-private-5g-and-lte-networks-depac6747317/web
 * HaLOW Wifi
