@@ -1,6 +1,6 @@
 ## Enshittification In-Process
 
-* CentOS - [VICE overview story,](https://www.vice.com/en/article/the-red-hat-drama-is-highlighting-open-source-softwares-growing-pains/) - Cutting v8 users throats well early into their LTS promise was cold blooded, whatever, after the IBM takeover we kind of knew it was coming.. the community will rise up after that rocky news right? T[hen the source code licensing change really wedged that greedy foot in supporters behinds.](https://www.servethehome.com/ibm-red-hat-puts-rhel-source-behind-paywall/)
+* CentOS - [VICE overview story,](https://www.vice.com/en/article/the-red-hat-drama-is-highlighting-open-source-softwares-growing-pains/) - Cutting v8 users throats well early into their LTS promise was cold blooded, whatever, after the IBM takeover we kind of knew it was coming.. the community will rise up after that rocky news right? [Then the source code licensing change really wedged that greedy foot in supporters behinds.](https://www.servethehome.com/ibm-red-hat-puts-rhel-source-behind-paywall/)
 
 * pfSense - [This reddit post sums it up.](https://www.reddit.com/r/selfhosted/comments/17i1dns/pfsense_just_messed_with_their_userbase_again/) - The BS flame wars online their executives participated in and [messing with the OPNsense domain was also pretty embarrassing for them and their users](https://opnsense.org/opnsense-com/).
 
