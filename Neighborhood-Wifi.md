@@ -1,5 +1,3 @@
-# Neighborhood Wifi
-***
 ## Community/Neighborhood Wifi Protocols
 * PrivateLTE
   * Compatible Apple Devices - https://support.apple.com/guide/deployment/support-for-private-5g-and-lte-networks-depac6747317/web
