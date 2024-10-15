@@ -1,5 +1,5 @@
 ## Websites
-* Matesusz Site - Releases DOS applications like ETHFLOP/EtherDFS and many others. ( http://mateusz.viste.fr/software/ )
+* Matesusz Site - Releases DOS apps like ETHFLOP/EtherDFS and others. ( http://mateusz.viste.fr/software/ )
 * Awesome DOS - Curated list of DOS resources/apps/games. ( https://github.com/balintkissdev/awesome-dos )
 
 ## System Utilities
