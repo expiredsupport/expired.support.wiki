@@ -5,4 +5,6 @@
 
 ## System Utilities
 * ETHFLOP - Mount floppy images as a floppy drive over the network in DOS. ( https://ethflop.sourceforge.net/ )
-* EtherDFS - DOS based network filesystem driver. ( https://etherdfs.sourceforge.net/ )
+* EtherDFS - Network filesystem driver. ( https://etherdfs.sourceforge.net/ )
+* SHSU Utils - Emulate CD/DVD ( http://adoxa.altervista.org/shsucdx/ )
+* Fake Utils - Emulate EMPTY CD/DVD drive & load images ( http://www.math.uni-rostock.de/~nfa506/fakecddr.html )
