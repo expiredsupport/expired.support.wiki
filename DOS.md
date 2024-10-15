@@ -3,6 +3,9 @@
 * Awesome DOS - Curated list of DOS resources/apps/games. ( https://github.com/balintkissdev/awesome-dos )
 * Simtel DOS Collection - http://www.lanet.lv/simtel.net/msdos/diskutil-pre.html
 
+## OS
+* MS-DOS 6.22 w/ Enhanced Tools ( https://winworldpc.com/download/c38fc38d-68c2-bbe2-80a6-4b11c3a4c2ac )
+
 ## System Utilities
 * ETHFLOP - Mount floppy images as a floppy drive over the network in DOS. ( https://ethflop.sourceforge.net/ )
 * EtherDFS - Network filesystem driver. ( https://etherdfs.sourceforge.net/ )
