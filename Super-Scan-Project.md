@@ -4,3 +4,6 @@
 
 ## Self Hosted PDF Compressor 
 * Stirling Tools - https://github.com/Stirling-Tools/Stirling-PDF
+
+## Web Based 
+* ILovePDF - https://www.ilovepdf.com/
