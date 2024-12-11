@@ -9,6 +9,7 @@ Perfect for booting from Ventoy!
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
 * AOMEI Partition Assistant Technician - https://www.aomeitech.com/pa/technician.html
 * Macrium Reflect - https://www.macrium.com/products/home
+* O&O Bluecon - https://www.oo-software.com/en/oo-bluecon-disaster-recovery-for-companies/use-case-scenarios
 
 ## To Research
 
