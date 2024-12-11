@@ -1,7 +1,7 @@
 Perfect for booting from Ventoy!
 
 ## Linux Based
-* Ubuntu Budgie:fire: - General Use for Mac Enthusiasts - https://ubuntubudgie.org/
+* Ubuntu Budgie :fire: - General Use for Mac Enthusiasts - https://ubuntubudgie.org/
 * PartedMagic - System Recovery LiveCD - https://partedmagic.com/
 * Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 * TailsOS - Privacy/Immutable LiveCD - https://tails.net/about/index.en.html 
@@ -15,10 +15,10 @@ Perfect for booting from Ventoy!
 
 
 ## Windows Based
+* O&O Bluecon :fire: - https://www.oo-software.com/en/oo-bluecon-disaster-recovery-for-companies/use-case-scenarios
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
 * AOMEI Partition Assistant Technician - https://www.aomeitech.com/pa/technician.html
 * Macrium Reflect - https://www.macrium.com/products/home
-* O&O Bluecon - https://www.oo-software.com/en/oo-bluecon-disaster-recovery-for-companies/use-case-scenarios
 * Macroit Partition Expert - https://macrorit.com/partition-magic-manager/professional-edition.html
 * Hasleo Disk Clone - https://www.easyuefi.com/disk-clone/disk-clone-home.html
 * Symantec Ghost - https://www.broadcom.com/products/endpoint-management/ghost-solutions-suite
