@@ -1,8 +1,7 @@
 Perfect for booting from Ventoy!
 
 ## Linux Based
-* SystemRescue - Linux based emergency system recovery. -https://www.system-rescue.org/Download/
-* PartedMagic - Linux based emergency system recovery. - https://partedmagic.com/
+* PartedMagic - LiveCD & System Recovery. - https://partedmagic.com/
 
 
 ## Windows Based
@@ -17,3 +16,4 @@ Perfect for booting from Ventoy!
 * DLC Boot - Good looking WinPE based, but no "official" site or information?
 * Gandalf WinPE - LOTS of utilities, still waiting for a 2024 release. - http://windowsmatters.com/
   * Novaspirit Tech reviewed https://www.youtube.com/watch?v=tL5XYih3ODU 
+* SystemRescue - Linux based emergency system recovery, but won't boot? - https://www.system-rescue.org/Download/
