@@ -1,6 +1,7 @@
 Perfect for booting from Ventoy!
 
 ## Linux Based
+* Ubuntu Budgie - :fire: - General Use for Mac Enthusiasts - https://ubuntubudgie.org/
 * PartedMagic - System Recovery LiveCD - https://partedmagic.com/
 * Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 * TailsOS - Privacy/Immutable LiveCD - https://tails.net/about/index.en.html 
@@ -12,6 +13,7 @@ Perfect for booting from Ventoy!
 * LibreELEC - Media Serving based on Kodi - https://libreelec.tv/
 * ParrotOS Security Edition - Pentesting LiveCD - https://www.parrotsec.org
 
+
 ## Windows Based
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
 * AOMEI Partition Assistant Technician - https://www.aomeitech.com/pa/technician.html
@@ -20,6 +22,7 @@ Perfect for booting from Ventoy!
 * Macroit Partition Expert - https://macrorit.com/partition-magic-manager/professional-edition.html
 * Hasleo Disk Clone - https://www.easyuefi.com/disk-clone/disk-clone-home.html
 * Symantec Ghost - https://www.broadcom.com/products/endpoint-management/ghost-solutions-suite
+* Hiren's BootCD PE - https://www.hirensbootcd.org/download/
 
 ## Android Based
 * BlissOS - Android Desktop OS - https://blissos.org/index.html#download
