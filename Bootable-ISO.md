@@ -1,7 +1,7 @@
 Perfect for booting from Ventoy!
 
 ## Linux Based
-* PartedMagic - LiveCD & System Recovery - https://partedmagic.com/
+* PartedMagic - System Recovery LiveCD - https://partedmagic.com/
 * Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 * TailsOS - Privacy/Immutable LiveCD - https://tails.net/about/index.en.html 
 * KaliOS - Pentesting LiveCD - https://www.kali.org/get-kali/#kali-live
