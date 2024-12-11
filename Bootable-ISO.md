@@ -9,7 +9,7 @@ Perfect for booting from Ventoy!
 * Paladin Edge - Forensic LiveCD - https://sumuri.com/product/paladin-edge-64-bit/
 * ShredOS - SSD/HDD Secure Wipe LiveCD - https://github.com/PartialVolume/shredos.x86_64
 * LibreELEC - Media Serving based on Kodi - https://libreelec.tv/
-* ParrotOS Live-Security/HTB - Pentesting LiveCD - https://www.parrotsec.org
+* ParrotOS Security Edition - Pentesting LiveCD - https://www.parrotsec.org
 
 ## Windows Based
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
