@@ -4,6 +4,7 @@ Perfect for booting from Ventoy!
 * PartedMagic - LiveCD & System Recovery - https://partedmagic.com/
 * Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 * TailsOS - Privacy/Immutable LiveCD - https://tails.net/about/index.en.html 
+* KaliOS - Pentest LiveCD - https://www.kali.org/get-kali/#kali-live
 
 ## Windows Based
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
