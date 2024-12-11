@@ -8,6 +8,7 @@ Perfect for booting from Ventoy!
 * PureOS - Freedom Respecting Linux LiveCD - 
 * Paladin Edge - Forensic LiveCD - https://sumuri.com/product/paladin-edge-64-bit/
 * ShredOS - SSD/HDD Secure Wipe LiveCD - https://github.com/PartialVolume/shredos.x86_64
+* LibreELEC - Media Serving based on Kodi - https://libreelec.tv/
 
 ## Windows Based
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
