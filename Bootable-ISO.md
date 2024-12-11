@@ -1,7 +1,8 @@
 Perfect for booting from Ventoy!
 
 ## Linux Based
-* PartedMagic - LiveCD & System Recovery. - https://partedmagic.com/
+* PartedMagic - LiveCD & System Recovery - https://partedmagic.com/
+* Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 
 
 ## Windows Based
@@ -10,6 +11,8 @@ Perfect for booting from Ventoy!
 * Macrium Reflect - https://www.macrium.com/products/home
 * O&O Bluecon - https://www.oo-software.com/en/oo-bluecon-disaster-recovery-for-companies/use-case-scenarios
 * Macroit Partition Expert - https://macrorit.com/partition-magic-manager/professional-edition.html
+* Hasleo Disk Clone - https://www.easyuefi.com/disk-clone/disk-clone-home.html
+* Symantec Ghost - https://www.broadcom.com/products/endpoint-management/ghost-solutions-suite
 
 ## To Research
 
