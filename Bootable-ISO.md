@@ -12,4 +12,4 @@ Perfect for booting from Ventoy!
 
 * DLC Boot - Good looking WinPE based, but no "official" site or information?
 * Gandalf WinPE - LOTS of utilities, still waiting for a 2024 release. - http://windowsmatters.com/
-    ** Novaspirit Tech reviewed https://www.youtube.com/watch?v=tL5XYih3ODU 
+** Novaspirit Tech reviewed https://www.youtube.com/watch?v=tL5XYih3ODU 
