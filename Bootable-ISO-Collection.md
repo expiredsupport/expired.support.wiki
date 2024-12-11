@@ -2,10 +2,10 @@ Perfect for booting from Ventoy!
 
 ## Linux Based
 * Ubuntu Budgie :fire: - General Use for Mac Enthusiasts - https://ubuntubudgie.org/
+* Memtest86 Pro :fire: - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
+* KaliOS :fire: - Pentesting LiveCD - https://www.kali.org/get-kali/#kali-live
 * PartedMagic - System Recovery LiveCD - https://partedmagic.com/
-* Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 * TailsOS - Privacy/Immutable LiveCD - https://tails.net/about/index.en.html 
-* KaliOS - Pentesting LiveCD - https://www.kali.org/get-kali/#kali-live
 * PureOS - Freedom Respecting Linux LiveCD - 
 * Paladin Edge - Forensic LiveCD - https://sumuri.com/product/paladin-edge-64-bit/
 * CAINEOS - Forensic LiveCD - https://www.caine-live.net/page6/page6.html
@@ -25,7 +25,7 @@ Perfect for booting from Ventoy!
 * Hiren's BootCD PE - https://www.hirensbootcd.org/download/
 
 ## Android Based
-* BlissOS - Android Desktop OS - https://blissos.org/index.html#download
+* BlissOS :fire: - Android Desktop OS - https://blissos.org/index.html#download
 
 ## To Research
 * Acronis True Image Sep2024 Release locks up.
