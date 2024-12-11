@@ -25,6 +25,7 @@ Perfect for booting from Ventoy!
 * BlissOS - Android Desktop OS - https://blissos.org/index.html#download
 
 ## To Research
+* UFS Explorer RecoveryCD - Does this actually access APFS too? - https://www.ufsexplorer.com/recovery-cd/
 * PrimeOS - Indian Android Desktop OS - Still being updated from 2022? - https://www.primeos.in/download/
 * PostmarketOS - Touch based Linux for Phones/Tablets - https://postmarketos.org/install/
 * DLC Boot - Good looking WinPE based, but no "official" site or information?
