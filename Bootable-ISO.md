@@ -7,6 +7,7 @@ Perfect for booting from Ventoy!
 
 ## Windows Based
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
+* AOMEI Partition Assistant Technician - https://www.aomeitech.com/pa/technician.html
 
 ## To Research
 
