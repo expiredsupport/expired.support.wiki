@@ -5,6 +5,7 @@ Perfect for booting from Ventoy!
 * Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 * TailsOS - Privacy/Immutable LiveCD - https://tails.net/about/index.en.html 
 * KaliOS - Pentesting LiveCD - https://www.kali.org/get-kali/#kali-live
+* PureOS - Freedom Respecting Linux LiveCD - 
 
 ## Windows Based
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
@@ -16,6 +17,7 @@ Perfect for booting from Ventoy!
 * Symantec Ghost - https://www.broadcom.com/products/endpoint-management/ghost-solutions-suite
 
 ## To Research
+* PrimeOS - Indian Android Desktop OS - Still being updated from 2022? - https://www.primeos.in/download/
 * PostmarketOS - Touch based Linux for Phones/Tablets - https://postmarketos.org/install/
 * DLC Boot - Good looking WinPE based, but no "official" site or information?
 * Gandalf WinPE - LOTS of utilities, still waiting for a 2024 release. - http://windowsmatters.com/
