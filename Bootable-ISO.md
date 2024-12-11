@@ -10,6 +10,7 @@ Perfect for booting from Ventoy!
 * AOMEI Partition Assistant Technician - https://www.aomeitech.com/pa/technician.html
 * Macrium Reflect - https://www.macrium.com/products/home
 * O&O Bluecon - https://www.oo-software.com/en/oo-bluecon-disaster-recovery-for-companies/use-case-scenarios
+* Macroit Partition Expert - https://macrorit.com/partition-magic-manager/professional-edition.html
 
 ## To Research
 
