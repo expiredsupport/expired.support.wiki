@@ -3,7 +3,7 @@ Perfect for booting from Ventoy!
 ## Linux Based
 * PartedMagic - LiveCD & System Recovery - https://partedmagic.com/
 * Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
-
+* TailsOS - Privacy/Immutable LiveCD - https://tails.net/about/index.en.html 
 
 ## Windows Based
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
@@ -15,7 +15,6 @@ Perfect for booting from Ventoy!
 * Symantec Ghost - https://www.broadcom.com/products/endpoint-management/ghost-solutions-suite
 
 ## To Research
-
 * DLC Boot - Good looking WinPE based, but no "official" site or information?
 * Gandalf WinPE - LOTS of utilities, still waiting for a 2024 release. - http://windowsmatters.com/
   * Novaspirit Tech reviewed https://www.youtube.com/watch?v=tL5XYih3ODU 
