@@ -1,7 +1,7 @@
 Perfect for booting from Ventoy!
 
 ## Linux Based
-* Ubuntu Budgie - :fire: - General Use for Mac Enthusiasts - https://ubuntubudgie.org/
+* Ubuntu Budgie:fire: - General Use for Mac Enthusiasts - https://ubuntubudgie.org/
 * PartedMagic - System Recovery LiveCD - https://partedmagic.com/
 * Memtest86 Pro - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 * TailsOS - Privacy/Immutable LiveCD - https://tails.net/about/index.en.html 
