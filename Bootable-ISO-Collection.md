@@ -12,6 +12,7 @@ Perfect for booting from Ventoy!
 * ShredOS - SSD/HDD Secure Wipe LiveCD - https://github.com/PartialVolume/shredos.x86_64
 * LibreELEC - Media Serving based on Kodi - https://libreelec.tv/
 * ParrotOS Security Edition - Pentesting LiveCD - https://www.parrotsec.org
+* Rescuezilla - FOSS Clonezilla GUI LiveCD - https://github.com/rescuezilla/rescuezilla
 
 
 ## Windows Based
