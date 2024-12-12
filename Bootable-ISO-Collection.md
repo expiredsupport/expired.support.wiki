@@ -16,6 +16,7 @@ Perfect for booting from Ventoy!
 
 ## Windows Based
 * O&O Bluecon :fire: - https://www.oo-software.com/en/oo-bluecon-disaster-recovery-for-companies/use-case-scenarios
+* Active@KillDisk :fire: - SSD/HDD Secure Wipe - https://www.killdisk.com/killdisk-ultimate.htm
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
 * AOMEI Partition Assistant Technician - https://www.aomeitech.com/pa/technician.html
 * Macrium Reflect - https://www.macrium.com/products/home
@@ -23,6 +24,9 @@ Perfect for booting from Ventoy!
 * Hasleo Disk Clone - https://www.easyuefi.com/disk-clone/disk-clone-home.html
 * Symantec Ghost - https://www.broadcom.com/products/endpoint-management/ghost-solutions-suite
 * Hiren's BootCD PE - https://www.hirensbootcd.org/download/
+* DiskGenius - https://www.diskgenius.com/
+* Win11/10 Installer - https://www.microsoft.com/en-us/software-download/windows11
+
 
 ## Android Based
 * BlissOS :fire: - Android Desktop OS - https://blissos.org/index.html#download
