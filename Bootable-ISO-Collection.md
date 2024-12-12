@@ -1,7 +1,4 @@
 Perfect for booting from Ventoy!
-Key
-:memo: = Release Notes/Blog/News
-:earth_americas: = Website
 
 ## Linux Based
 * Ubuntu Budgie 🔥 - Ubuntu General Use LiveCD (for Mac Enthusiasts) - [🌎](https://ubuntubudgie.org/about-us/) [:memo:](https://ubuntubudgie.org/blog/)
