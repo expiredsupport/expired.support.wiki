@@ -1,4 +1,5 @@
 Perfect for booting from Ventoy!
+Key
 :memo: = Release Notes/Blog/News
 :earth_americas: = Website
 
