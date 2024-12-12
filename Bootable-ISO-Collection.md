@@ -1,7 +1,7 @@
 Perfect for booting from Ventoy!
 
 ## Linux Based
-* Ubuntu Budgie :fire: - General Use LiveCD for Mac Enthusiasts - https://ubuntubudgie.org/
+* Ubuntu Budgie 🔥 - General Use LiveCD for Mac Enthusiasts - [🌎](https://ubuntubudgie.org/)
 * Memtest86 Pro :fire: - Test/Diagnose RAM - https://www.memtest86.com/pricing.html
 * KaliOS :fire: - Pentesting LiveCD - https://www.kali.org/get-kali/#kali-live
 * PartedMagic - System Recovery LiveCD - https://partedmagic.com/
