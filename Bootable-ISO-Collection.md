@@ -28,6 +28,7 @@ Perfect for booting from Ventoy!
 * BlissOS :fire: - Android Desktop OS - https://blissos.org/index.html#download
 
 ## To Research
+* Windows OS Builds w/ Updates Slip-streamed https://uupdump.net/
 * Acronis True Image Sep2024 Release locks up.
 * UFS Explorer RecoveryCD - Does this actually access APFS too? - https://www.ufsexplorer.com/recovery-cd/
   * https://www.ufsexplorer.com/articles/basic-procedures/create-bootable-drive/
