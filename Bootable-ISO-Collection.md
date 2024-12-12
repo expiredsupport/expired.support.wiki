@@ -17,6 +17,7 @@ Perfect for booting from Ventoy!
 
 ## Windows Based
 * O&O Bluecon :fire: - https://www.oo-software.com/en/oo-bluecon-disaster-recovery-for-companies/use-case-scenarios
+* O&O DiskImage - [:earth_americas:](https://www.oo-software.com/en/products/oodiskimage/comparison) [:ledger:](https://www.oo-software.com/en/support/productreleases)
 * Active@KillDisk :fire: - SSD/HDD Secure Wipe - https://www.killdisk.com/killdisk-ultimate.htm
 * EaseUS Partition Master - https://www.easeus.com/partition-manager/
 * AOMEI Partition Assistant Technician - https://www.aomeitech.com/pa/technician.html
