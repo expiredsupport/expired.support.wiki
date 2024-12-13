@@ -34,6 +34,8 @@ Perfect for booting from Ventoy!
 * BlissOS :fire: - Android Desktop OS - https://blissos.org/index.html#download
 
 ## To Research
+* Active*Killdisk has a WinPE creator installed with the Windows App. Possible Apps?
+ * XNView since it supports heic/heif?
 * Windows OS Builds w/ Updates Slip-streamed https://uupdump.net/
 * Acronis True Image Sep2024 Release locks up.
 * UFS Explorer RecoveryCD - Does this actually access APFS too? - https://www.ufsexplorer.com/recovery-cd/
