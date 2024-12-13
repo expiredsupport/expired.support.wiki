@@ -34,6 +34,7 @@ Perfect for booting from Ventoy!
 * BlissOS :fire: - Android Desktop OS - https://blissos.org/index.html#download
 
 ## To Research
+* Add Localsend portable app and ShareDrop.io link to LiveCD desktop and Ventoy base folder.
 * Active*Killdisk has a WinPE creator installed with the Windows App. Possible Apps?
   * XNView since it supports heic/heif?
 * Windows OS Builds w/ Updates Slip-streamed https://uupdump.net/
