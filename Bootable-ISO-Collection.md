@@ -34,6 +34,7 @@ Perfect for booting from Ventoy!
 * BlissOS :fire: - Android Desktop OS - https://blissos.org/index.html#download
 
 ## To Research
+* Add CrystalDiskInfo from PortableApps.com
 * Add McAfee Stinger from PortableApps.com
 * Add/Enhance [Laragon HTTP(S) Server](https://laragon.org/) for personal LiveCD.
 * Add Localsend portable app and ShareDrop.io link to personal LiveCD desktop and Ventoy base folder.
