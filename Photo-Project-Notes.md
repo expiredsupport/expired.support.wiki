@@ -11,7 +11,7 @@ Notes for large photo projects.
 
 * Adobe Bridge - Comes with Photoshop/Elements and uses XMP.
 * digiKam - Open source digital photo management software.
+* Photo Mechanic - Edits XMP and IPTC. Leaves EXIF alone.
 * XnView MP - Fast freeware image viewer but not the best editor.
 * TagSpaces - Uses sidecar & renaming files instead of profiles.
 * NeededApps MetaImage - Mac app that edits all three big standards.
-* Photo Mechanic - Edits XMP and IPTC. Leaves EXIF alone.
