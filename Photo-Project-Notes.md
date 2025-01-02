@@ -10,7 +10,7 @@ Notes for large photo projects.
 # Tagging Applications
 
 * Adobe Bridge - Comes with Photoshop/Elements and uses XMP.
-* digiKam - Open source digital photo management software.
+* digiKam - Open source digital photo management software. (8.6 contains iPhone 16 updates!)
 * Photo Mechanic - Edits XMP and IPTC. Leaves EXIF alone.
 * XnView MP - Fast freeware image viewer but not the best editor.
 * TagSpaces - Uses sidecar & renaming files instead of profiles.
