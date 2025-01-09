@@ -4,6 +4,7 @@ Notes for large photo projects.
 
 * EXIF - Primarily direct camera to file information.
 * IPTC - Extension made primarily for journalists, very expansive.
+* IPTC Software Support - https://iptc.org/standards/photo-metadata/software-support/
 * XMP -  Adobe based metadata standard. Here because Photoshop/Illustrator/Lightroom/Bridge primarily use it.
 * ICC - Deals more with color profile information of images.
  
