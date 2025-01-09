@@ -15,3 +15,7 @@ Notes for large photo projects.
 * XnView MP - Fast freeware image viewer but not the best editor.
 * TagSpaces - Uses sidecar & renaming files instead of profiles.
 * NeededApps MetaImage - Mac app that edits all three big standards.
+
+# Tagging Services
+* Mylio
+* FOREVER
