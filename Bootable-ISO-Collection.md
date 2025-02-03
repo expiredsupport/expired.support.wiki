@@ -47,6 +47,7 @@ Perfect for booting from Ventoy!
 * Add CrystalDiskInfo from PortableApps.com
 * Add McAfee Stinger from PortableApps.com
 * Add/Enhance [Laragon HTTP(S) Server](https://laragon.org/) for personal LiveCD.
+* Maybe [Mongoose](https://mongoose.ws/binary/) Web Server is better?
 * Add Localsend portable app and ShareDrop.io link to personal LiveCD desktop and Ventoy base folder.
 * Active*Killdisk has a WinPE creator installed with the Windows App. Possible Apps?
   * XNView since it supports heic/heif?
