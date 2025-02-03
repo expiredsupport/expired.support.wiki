@@ -41,7 +41,7 @@ Perfect for booting from Ventoy!
 * [Kingston SSD Manager](https://www.kingston.com/en/support/technical/ssdmanager) (Secure Erase, Diags, Health Check, Firmware)
 * [Solidigm Tools](https://www.solidigm.com/support-page/maintenance-tools/ka-00011.html) (Secure Erase, Diags, Health Check, Firmware)
 * [Silicon Power SPToolbox](https://www.silicon-power.com//web/download-toolbox) (Secure Erase, Diags, Wear out count, performance)
- [Seagate SeaChest](https://www.seagate.com/support/software/seachest/) (Bootable USB, Secure Erase, Diags, SMART)
+* [Seagate SeaChest](https://www.seagate.com/support/software/seachest/) (Bootable USB, Secure Erase, Diags, SMART)
 
 ## To Research
 * Add CrystalDiskInfo from PortableApps.com
