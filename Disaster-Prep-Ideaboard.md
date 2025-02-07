@@ -11,6 +11,7 @@
 ## Offline Operating Systems
 
 * EndlessOS - Offline OS geared towards students and learning. 
+* Tiny 11 Builder - Potential Windows 11 ISO builder stripped down and allows offline install.
 
 
 ## Offline Media Ideas
