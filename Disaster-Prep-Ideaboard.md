@@ -6,3 +6,15 @@
 * Starlink Mini with ROAM Plan - https://www.starlink.com/roam
 
 * Top 5 Satellite Messaging/Beacon solutions - https://www.outdoorgearlab.com/topics/camping-and-hiking/best-personal-locator-beacon
+
+
+## Offline Operating Systems
+
+* EndlessOS - Offline OS geared towards students and learning. 
+
+
+## Offline Media Ideas
+
+* Morning Brew downloaded from gmail from mid 2021 and viewed through Thunderbird.
+* Top 100 Novels
+* Top 100 SciFi Novels
