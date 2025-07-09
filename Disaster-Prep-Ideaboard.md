@@ -20,3 +20,7 @@
 * Top 100 Novels
 * Top 100 SciFi Novels
 * [IAAB (Internet In a Box)](https://wiki.iiab.io/go/FAQ)
+
+## Offline Apps
+
+* [BitChat](https://github.com/jackjackbits/bitchat) - BLE IRC by Jack Dorsey Twitter Founder 
