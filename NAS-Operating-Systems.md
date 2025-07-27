@@ -1,3 +1,5 @@
+These are basically NAS functionality but with server applications baked in as easy options.
+
 # Browser Full GUI
 * CasaOS - (Warning! China company.) https://casaos.zimaspace.com/
 * Umbrel - https://umbrel.com
