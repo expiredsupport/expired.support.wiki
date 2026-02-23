@@ -22,3 +22,7 @@ While Linux is a main focus, Mac/Windows/iOS/Android compatible apps will also b
 
 ### Video (mp4, mkv)
 * VLC - Cross platform and simply the best.
+
+## Future Ideas
+* Self Hosted LLM for offline/survival situations.
+** Pre-vectorized databases?
