@@ -23,6 +23,9 @@ While Linux is a main focus, Mac/Windows/iOS/Android compatible apps will also b
 ### Video (mp4, mkv)
 * VLC - Cross platform and simply the best.
 
+### Web Archive (zim)
+* [Kiwix](https://kiwix.org/en/applications/) - An offline web site archive reader. (Has Wikipedia dumps.)
+
 ## Future Ideas
 Ideas that I need to further research.
 
