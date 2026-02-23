@@ -1,8 +1,13 @@
 America Offline is just a codename for a project to create a perpetually offline media consumption and serving framework.
 
-### Operating Systems
+## Operating Systems
+
+### Linux
 * Debian Stable - Long term support, infinite configuration.
 * DietPi - Creates servers instantly on raspberry pi and x64 hardware.
+
+### Windows
+
 
 ## Apps
 
