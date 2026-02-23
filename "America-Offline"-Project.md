@@ -1,6 +1,7 @@
 America Offline is just a codename for a project to create a perpetually offline media consumption and serving framework.
 
 ## Operating Systems
+Windows apps for quick computer usage and Linux for longevity.
 
 ### Linux
 * Debian Stable - Long term support, infinite configuration.
