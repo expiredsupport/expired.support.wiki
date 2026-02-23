@@ -24,5 +24,7 @@ While Linux is a main focus, Mac/Windows/iOS/Android compatible apps will also b
 * VLC - Cross platform and simply the best.
 
 ## Future Ideas
+Ideas that I need to further research.
+
 * Self Hosted LLM for offline/survival situations.
 ** Pre-vectorized databases?
