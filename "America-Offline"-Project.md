@@ -16,6 +16,7 @@ While Linux is a main focus, Mac/Windows/iOS/Android compatible apps will also b
 
 ### Reading (eBooks, PDF)
 * Calibre - Reader / Server / Converter for multiple platforms.
+* Thorium Reader - Cross platform and interesting.
 * KOReader - Excellent reader for multiple platforms.
 * Foliate - Excellent reader for multiple platforms.
 
