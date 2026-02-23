@@ -1,0 +1,17 @@
+America Offline is just a codename for a project to create a perpetually offline media consumption and serving framework.
+
+### Operating Systems
+* Debian Stable - Long term support, infinite configuration.
+* DietPi - Creates servers instantly on raspberry pi and x64 hardware.
+
+## Apps
+
+While Linux is a main focus, Mac/Windows/iOS/Android compatible apps will also be evaluated.
+
+### Reading (eBooks, PDF)
+* Calibre - Reader / Server / Converter for multiple platforms.
+* KOReader - Excellent reader for multiple platforms.
+* Foliate - Excellent reader for multiple platforms.
+
+### Video (mp4, mkv)
+* VLC - Cross platform and simply the best.
