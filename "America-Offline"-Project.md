@@ -26,6 +26,9 @@ While Linux is a main focus, Mac/Windows/iOS/Android compatible apps will also b
 ### Web Archive (zim)
 * [Kiwix](https://kiwix.org/en/applications/) - An offline web site archive reader. (Has Wikipedia dumps.)
 
+### Audio (flac, mo3)
+* Audacious - Can use Winamp skins and multi platform.
+
 ## Future Ideas
 Ideas that I need to further research.
 
