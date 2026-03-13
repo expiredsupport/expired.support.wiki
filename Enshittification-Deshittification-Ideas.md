@@ -4,11 +4,12 @@
 
 * Kodi - XBMC (XBOX Media Center) project deserved a better legacy than you.
 
+* TrueNAS - In order to combat "piracy" and overseas vanity rebasing they are closed sourcing their build scripts.
 
 
 ## Enshittification Complete (No Hope)
 
-* Synology - SMART HDD values removal. HEIF codec removal. Branded drive push.
+* Synology - SMART HDD values removal. HEIF codec removal. Branded drive push. They've recently tried to save face with a [slight reversal](https://arstechnica.com/gadgets/2025/10/synology-caves-walks-back-some-drive-restrictions-on-upcoming-nas-models/) of the branded drive policy but it is highly likely just a PR stunt.
 
 * CentOS - [VICE overview story,](https://www.vice.com/en/article/the-red-hat-drama-is-highlighting-open-source-softwares-growing-pains/) - Cutting v8 users throats well early into their LTS promise was cold blooded, whatever, after the IBM takeover we kind of knew it was coming.. the community will rise up after that rocky news right? [Then the source code licensing change really wedged that greedy foot in supporters behinds.](https://www.servethehome.com/ibm-red-hat-puts-rhel-source-behind-paywall/)
 
