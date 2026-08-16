@@ -18,6 +18,7 @@ While Linux is a main focus, Mac/Windows/iOS/Android compatible apps will also b
 * Calibre - Reader / Server / Converter for multiple platforms.
 * Thorium Reader - Cross platform and interesting.
 * KOReader - Excellent reader for multiple platforms.
+* Readest - Can sync with KOReader, FOSS / cross platform.
 * Foliate - Excellent reader for multiple platforms.
 
 ### Video (mp4, mkv)
