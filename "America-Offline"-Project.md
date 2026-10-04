@@ -2,14 +2,15 @@ America Offline is just a codename for a project to create a perpetually offline
 
 # Current Implementation
 
-U6
-U5
-U4
-U3
-U2
-U1
+### Kenuko 6U Rack
+U6 Blank panel for stability
+U5 Elitedesk - Running Project Nomad on Ubuntu Server
+U4 Netgear / Raspberry Pi - Running DietPi
+U3 currently
+U2. \ printing to fill...
+U1 Blank panel for stability / cord room.
 
-
+### Elitedesk
 
 
 
