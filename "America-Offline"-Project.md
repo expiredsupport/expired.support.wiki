@@ -3,15 +3,26 @@ America Offline is just a codename for a project to create a perpetually offline
 # Current Implementation
 
 ### Kenuko 6U Rack  
-U6 Blank panel for stability  
-U5 Elitedesk - Running Project Nomad on Ubuntu Server  
-U4 Netgear / Raspberry Pi - Running DietPi  
-U3 currently  
-U2. \ printing to fill...  
-U1 Blank panel for stability / cord room  
+U6 Elitedesk - Running Project Nomad on Ubuntu Server.   
+U5 Netgear / Raspberry Pi - Running DietPi.    
+U4 currently printing.  
+U3 currently printing.  
+U2 Blank panel for stability / cord room.     
+U1 Blank panel for stability / cord room.    
 
-### Elitedesk
+### Raspberry Pi 3B+
+OS = DietPi
+RAM = 4GB
+SDC = 256GB Samsung SD Card
+USB = 128GB USBA Sandisk Ultra Fit (Ventoy Formatted)
+APPS = Netboot.xyz
 
+
+### Elitedesk G3 800
+OS = Ubuntu Server
+RAM = 16GB
+SSD = 256GB
+APPS = Project Nomad, BookOrbit, Speedtest, Jellyfin (Planned - ROMM, Nginx)
 
 
 
