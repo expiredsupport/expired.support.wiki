@@ -2,6 +2,8 @@
 
 * pfSense - [This reddit post sums it up.](https://www.reddit.com/r/selfhosted/comments/17i1dns/pfsense_just_messed_with_their_userbase_again/) - The BS flame wars online their executives participated in and [messing with the OPNsense domain was also pretty embarrassing for them and their users](https://opnsense.org/opnsense-com/).
 
+* BookOrbit/BookLore (Same dev.) - [AI Moneygrab. This comment & post sums it up.](https://www.reddit.com/r/selfhosted/s/8MzoXvz8oQ)
+
 * Kodi - XBMC (XBOX Media Center) project deserved a better legacy than you.
 
 * TrueNAS - In order to combat "piracy" and overseas vanity rebasing they are closed sourcing their build scripts.
