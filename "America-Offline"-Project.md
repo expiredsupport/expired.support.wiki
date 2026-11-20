@@ -22,7 +22,7 @@ APPS = Netboot.xyz
 OS = Ubuntu Server
 RAM = 16GB
 SSD = 256GB
-APPS = Project Nomad, BookOrbit, Speedtest, Jellyfin (Planned - ROMM, Nginx)
+APPS = Project Nomad, Grimmory, Speedtest, Jellyfin, ROMM, Nginx.
 
 
 
